@@ -1,0 +1,62 @@
+/*
+ * Placeholder only — this file is NOT the design system.
+ * Real values are owned by:
+ *   POR-24 typography   POR-25 color tokens   POR-37 spacing and layout
+ * When those land, everything below gets replaced.
+ */
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+html {
+  -webkit-text-size-adjust: 100%;
+}
+
+body {
+  min-height: 100dvh;
+  background: #0a0a0a;
+  color: #ededed;
+  font-family:
+    ui-sans-serif,
+    system-ui,
+    -apple-system,
+    "Segoe UI",
+    Roboto,
+    "Helvetica Neue",
+    Arial,
+    sans-serif;
+  line-height: 1.5;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+.shell {
+  max-width: 72rem;
+  margin-inline: auto;
+  padding: clamp(1.5rem, 5vw, 4rem);
+}
+
+.eyebrow {
+  font-size: 0.875rem;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: #a1a1aa;
+}
+
+h1 {
+  margin-block: 0.5rem 0.75rem;
+  font-size: clamp(2.25rem, 6vw, 4.5rem);
+  font-weight: 600;
+  line-height: 1.05;
+}
+
+.lede {
+  max-width: 32rem;
+  font-size: clamp(1rem, 2vw, 1.25rem);
+  color: #d4d4d8;
+}

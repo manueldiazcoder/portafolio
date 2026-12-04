@@ -1,0 +1,323 @@
+"Summary","Issue Type","Epic Name","Epic Link","Description","Story Points","Priority","Labels","Component"
+"E0 Discovery & Strategy","Epic","E0 Discovery & Strategy","","Decisions that everything else depends on are written down and defended.","","High","area:content",""
+"E1 Brand & Visual Direction","Epic","E1 Brand & Visual Direction","","A direction that could not be mistaken for a template.","","High","area:design",""
+"E2 Content & Story","Epic","E2 Content & Story","","Copy that is specific, scannable, and backed by evidence.","","High","area:content",""
+"E3 Information Architecture","Epic","E3 Information Architecture","","A visitor always knows where they are and what to do next.","","High","area:design",""
+"E4 Design System","Epic","E4 Design System","","Consistency becomes cheap and intentional.","","High","area:design",""
+"E5 Core Build","Epic","E5 Core Build","","A deployable site with real content, not a mockup.","","High","area:build",""
+"E6 Signature Interaction","Epic","E6 Signature Interaction","","One memorable moment that performs and degrades gracefully.","","High","area:build",""
+"E7 Case Studies","Epic","E7 Case Studies","","Proof of judgment, not a screenshot gallery.","","High","panel:hiring",""
+"E8 Accessibility","Epic","E8 Accessibility","","WCAG 2.2 AA, verified by hand.","","High","panel:a11y",""
+"E9 Performance","Epic","E9 Performance","","Budgets met on hardware that is not yours.","","High","area:quality",""
+"E10 SEO & Analytics","Epic","E10 SEO & Analytics","","Discoverable and measurable, without surveillance.","","High","panel:seo",""
+"E11 Launch","Epic","E11 Launch","","Public, announced, monitored.","","High","area:quality",""
+"E12 Iteration","Epic","E12 Iteration","","Evidence-based improvement after launch.","","Medium","area:quality",""
+"E13 Recruiter Experience","Epic","E13 Recruiter Experience","","The 90-second path works on a phone, with one hand.","","High","panel:recruiter",""
+"Resolve the positioning statement","Task","","E0 Discovery & Strategy","Define who, what, and how in one sentence.
+
+Acceptance criteria:
+- No brackets remain; readable in one breath; saved in 01-product-vision.md","2","High","area:content","Content"
+"Define target market and role","Task","","E0 Discovery & Strategy","Decide the role, seniority, market, and remote status the site targets.
+
+Acceptance criteria:
+- Each element written in the hero copy plan","2","High","area:content","Content"
+"Benchmark teardown of eight sites","Task","","E0 Discovery & Strategy","Extract patterns from sites in the same field.
+
+Acceptance criteria:
+- 8 rows complete; one paragraph naming what I refuse to copy","3","High","area:design","Design"
+"Assess three publishable projects","Task","","E0 Discovery & Strategy","Score each project for publishability and available evidence.
+
+Acceptance criteria:
+- Each project scored on 4 axes; NDA risk noted","3","High","area:content","Content"
+"Define success metrics and measurement plan","Task","","E0 Discovery & Strategy","Turn the charter objectives into instrumentable metrics.
+
+Acceptance criteria:
+- 4 objectives with targets; events listed; baselines noted","2","High","area:quality","QA"
+"Configure Jira project and backlog","Task","","E0 Discovery & Strategy","Set up project PORT with epics, board, filters, and automation.
+
+Acceptance criteria:
+- 14 epics; top 20 stories estimated; board matches workflow","3","High","area:build","Infra"
+"Spike: stack, hosting, and domain","Spike","","E0 Discovery & Strategy","Compare three delivery options before building anything.
+
+Acceptance criteria:
+- Written recommendation with cost and deploy path; 4h timebox","3","High","area:build","Infra"
+"Define brand attributes and references","Task","","E1 Brand & Visual Direction","Agree on the feeling before choosing fonts and colors.
+
+Acceptance criteria:
+- 5 attributes; 20 references; one sentence describing the visual idea","3","High","area:design","Design"
+"Produce two visual directions","Task","","E1 Brand & Visual Direction","Explore two distinct directions and choose on evidence.
+
+Acceptance criteria:
+- Two documented directions; written reason for the chosen one","5","High","area:design","Design"
+"Select typography with licensing check","Task","","E1 Brand & Visual Direction","Choose one display and one text face.
+
+Acceptance criteria:
+- License verified; fallback stack defined; load cost measured","2","High","area:design","Design"
+"Build accessible color tokens","Task","","E1 Brand & Visual Direction","Define the palette and validate every text pair.
+
+Acceptance criteria:
+- 4.5:1 body and 3:1 large text; tokens documented","3","High","area:design","Design"
+"Design wordmark and mark","Task","","E1 Brand & Visual Direction","Create an identity that works without a stock logo.
+
+Acceptance criteria:
+- SVG; works at 24px and 200px; single color version","3","Medium","area:design","Design"
+"Write hero line with role and value","Task","","E2 Content & Story","State role and value above the fold.
+
+Acceptance criteria:
+- Role plus specialization; under 14 words; no empty adjectives","3","High","area:content","Content"
+"Write the About section","Task","","E2 Content & Story","Explain how you work, not what you like.
+
+Acceptance criteria:
+- 120 to 180 words; first person; one specific claim per paragraph","2","Medium","area:content","Content"
+"Draft case study one","Task","","E2 Content & Story","Write the first case study in the decision-led format.
+
+Acceptance criteria:
+- All sections present; at least one number with a baseline","5","High","area:content","Content"
+"Draft case study two","Task","","E2 Content & Story","Write the second case study on a different problem type.
+
+Acceptance criteria:
+- Same structure; at least one number with a baseline","5","High","area:content","Content"
+"Draft case study three including a failure","Task","","E2 Content & Story","Write the third case study with an honest reversal.
+
+Acceptance criteria:
+- Same structure; failure documented; what changed after","5","Medium","area:content","Content"
+"Align resume, site, and LinkedIn facts","Task","","E2 Content & Story","Remove every discrepancy across surfaces.
+
+Acceptance criteria:
+- Dates, titles, and companies identical everywhere","2","High","area:content","Content"
+"Define navigation and active states","Task","","E3 Information Architecture","Keep navigation predictable and accessible.
+
+Acceptance criteria:
+- Max 4 top-level items; active state visible; mobile menu keyboard accessible","2","High","area:design","Design"
+"Outline page content section by section","Task","","E3 Information Architecture","Give design real content to lay out.
+
+Acceptance criteria:
+- Every section has a purpose, a heading, and a word budget","3","High","area:content","Content"
+"Define the 90-second recruiter path","Task","","E3 Information Architecture","Document the fastest path from landing to contact.
+
+Acceptance criteria:
+- Path documented; every step reachable in 2 clicks or fewer","2","High","area:design","Design"
+"Design 404 and empty states","Task","","E3 Information Architecture","Prevent dead ends.
+
+Acceptance criteria:
+- 404 returns correct status and links home and work","2","Low","area:design","Design"
+"Define spacing and layout tokens","Task","","E4 Design System","Replace ad hoc values with a scale.
+
+Acceptance criteria:
+- Scale documented; container widths per breakpoint; exported as variables","2","High","area:build","Frontend"
+"Define responsive type scale","Task","","E4 Design System","Keep hierarchy intact at every viewport.
+
+Acceptance criteria:
+- 5 steps minimum; fluid where appropriate; line length 45 to 75 characters","3","High","area:build","Frontend"
+"Build core components","Task","","E4 Design System","Build once and reuse.
+
+Acceptance criteria:
+- Button, link, tag, card with all interaction states","5","High","area:build","Frontend"
+"Build section and layout primitives","Task","","E4 Design System","Compose pages predictably.
+
+Acceptance criteria:
+- Section shell with spacing variants; container; grid utility","3","High","area:build","Frontend"
+"Define motion tokens","Task","","E4 Design System","Keep timing consistent across components.
+
+Acceptance criteria:
+- 3 durations; 2 easings; usage rules documented","2","Medium","area:build","Frontend"
+"Document components","Task","","E4 Design System","Remove guesswork for future changes.
+
+Acceptance criteria:
+- One page per component with purpose, props, states, do and don't","2","Low","area:build","Frontend"
+"Set up repository with lint and CI","Task","","E5 Core Build","Automate quality from the first commit.
+
+Acceptance criteria:
+- Lint and typecheck on push; build fails on error","3","High","area:build","Infra"
+"Configure preview and production deploys","Task","","E5 Core Build","Review on real devices and ship safely.
+
+Acceptance criteria:
+- Preview per PR; production on merge; rollback documented","3","High","area:build","Infra"
+"Build the content pipeline","Task","","E5 Core Build","Publish a case study without touching layout code.
+
+Acceptance criteria:
+- Markdown or typed content; required fields validated at build","5","High","area:build","Frontend"
+"Build global layout and skip link","Task","","E5 Core Build","Make every page feel like one site.
+
+Acceptance criteria:
+- Header, footer, skip link; zero layout shift on load","3","High","area:build","Frontend"
+"Build the hero section","Task","","E5 Core Build","Answer who, what, and how above the fold.
+
+Acceptance criteria:
+- Name, role, value, primary and secondary CTA visible at 390x844","3","High","area:build","Frontend"
+"Build the work index","Task","","E5 Core Build","Let a recruiter scan three projects in 20 seconds.
+
+Acceptance criteria:
+- Three cards with problem, role, and outcome; no screenshot-only cards","3","High","area:build","Frontend"
+"Build the case study template","Task","","E5 Core Build","Make every case study read the same way.
+
+Acceptance criteria:
+- Fixed section order; table of contents; reading time shown","5","High","area:build","Frontend"
+"Build About and Contact pages","Task","","E5 Core Build","Give a clear route to a conversation.
+
+Acceptance criteria:
+- Email as mailto; form limited to name, email, message","3","High","area:build","Frontend"
+"Publish the resume PDF link","Task","","E5 Core Build","Make the recruiter action one click away.
+
+Acceptance criteria:
+- Under 2MB; text layer present; linked from hero and footer","2","High","area:content","Content"
+"Build the 404 page","Task","","E5 Core Build","Recover visitors who hit a dead end.
+
+Acceptance criteria:
+- Links home and work; styled consistently; correct status code","1","Low","area:build","Frontend"
+"Spike three interaction approaches","Spike","","E6 Signature Interaction","Choose an approach on evidence, not novelty.
+
+Acceptance criteria:
+- Three options with performance, effort, and fallback risk; recommendation written","3","High","type:signature","Frontend"
+"Prototype the chosen interaction","Task","","E6 Signature Interaction","Feel the timing before committing to production code.
+
+Acceptance criteria:
+- Prototype works; timing approved; mobile behavior defined","5","High","type:signature","Frontend"
+"Implement the signature interaction","Task","","E6 Signature Interaction","Ship the moment that makes the site memorable.
+
+Acceptance criteria:
+- 60fps on mid-range Android; no layout shift; tested on iOS Safari","8","Medium","type:signature","Frontend"
+"Add reduced-motion and no-JS fallbacks","Task","","E6 Signature Interaction","Keep the experience usable without motion or script.
+
+Acceptance criteria:
+- Animations removed cleanly; content order unchanged; nothing lost","3","High","type:signature","Frontend"
+"Measure interaction performance on device","Task","","E6 Signature Interaction","Replace claims with numbers.
+
+Acceptance criteria:
+- Frame timings recorded; LCP and INP within budget; saved to the issue","2","High","type:signature","QA"
+"Build decision blocks","Task","","E7 Case Studies","Show options, choice, tradeoff, and result.
+
+Acceptance criteria:
+- Each decision has options, choice, tradeoff, and result","5","High","area:design","Design"
+"Build the outcome metrics component","Task","","E7 Case Studies","Present numbers honestly.
+
+Acceptance criteria:
+- Baseline, change, timeframe, and method; no orphan percentages","2","High","area:design","Design"
+"Add process artifacts with captions","Task","","E7 Case Studies","Give peers something to judge craft by.
+
+Acceptance criteria:
+- Artifacts captioned with why they exist","3","Medium","area:design","Design"
+"Add the reflection section","Task","","E7 Case Studies","Show maturity and learning.
+
+Acceptance criteria:
+- What I would do differently present in all three case studies","2","Medium","area:content","Content"
+"Fix landmarks and heading order","Task","","E8 Accessibility","Support screen reader navigation.
+
+Acceptance criteria:
+- One h1 per page; landmarks present; no skipped heading levels","3","High","panel:a11y","QA"
+"Complete the keyboard path","Task","","E8 Accessibility","Make the site usable without a mouse.
+
+Acceptance criteria:
+- Skip link works; focus visible everywhere; no traps","3","High","panel:a11y","QA"
+"Run the contrast audit","Task","","E8 Accessibility","Ensure text is readable everywhere.
+
+Acceptance criteria:
+- Automated audit passes; manual check of text over images","2","High","panel:a11y","QA"
+"Test with a screen reader","Task","","E8 Accessibility","Verify what automated tools cannot catch.
+
+Acceptance criteria:
+- Tested with NVDA or VoiceOver; issues logged and fixed","3","High","panel:a11y","QA"
+"Fix form labels and error announcements","Task","","E8 Accessibility","Make recovery possible for keyboard and screen reader users.
+
+Acceptance criteria:
+- Labels linked; errors announced; no color-only signaling","3","Medium","panel:a11y","QA"
+"Honor reduced motion preference","Task","","E8 Accessibility","Respect motion sensitivity everywhere.
+
+Acceptance criteria:
+- prefers-reduced-motion honored on all animated components","2","High","panel:a11y","QA"
+"Add performance budgets to CI","Task","","E9 Performance","Fail the build before users notice.
+
+Acceptance criteria:
+- Lighthouse CI thresholds 95/100/100/100","3","High","area:quality","QA"
+"Optimize the image pipeline","Task","","E9 Performance","Ship fast images on mobile.
+
+Acceptance criteria:
+- AVIF and WebP; correct srcset; explicit dimensions; lazy below fold","3","High","area:build","Frontend"
+"Fix font loading strategy","Task","","E9 Performance","Avoid flash and layout shift.
+
+Acceptance criteria:
+- Subsetting; font-display decided; only critical face preloaded","2","High","area:build","Frontend"
+"Audit the JavaScript bundle","Task","","E9 Performance","Keep first input fast.
+
+Acceptance criteria:
+- Bundle budget defined; no dependency over 20kB without a decision","3","High","area:build","Frontend"
+"Run real device performance tests","Task","","E9 Performance","Replace lab numbers with field evidence.
+
+Acceptance criteria:
+- WebPageTest on throttled 4G plus a physical mid-range phone","2","Medium","area:quality","QA"
+"Add per-route metadata","Task","","E10 SEO & Analytics","Make search results relevant.
+
+Acceptance criteria:
+- Unique title and description per route; canonical URLs","2","High","panel:seo","Frontend"
+"Generate Open Graph images","Task","","E10 SEO & Analytics","Make shared links look professional.
+
+Acceptance criteria:
+- OG image per page at 1200x630; validated in two preview tools","3","High","panel:seo","Design"
+"Add sitemap and robots","Task","","E10 SEO & Analytics","Keep indexing clean.
+
+Acceptance criteria:
+- Sitemap generated at build; robots points to it; no stray noindex","2","High","panel:seo","Infra"
+"Add structured data","Task","","E10 SEO & Analytics","Disambiguate the person entity.
+
+Acceptance criteria:
+- Person schema with sameAs links; validated with Rich Results test","2","Medium","panel:seo","Frontend"
+"Instrument the funnel events","Task","","E10 SEO & Analytics","Measure the recruiter path.
+
+Acceptance criteria:
+- resume_download, contact_click, case_study_view, work_section_view","3","High","panel:seo","Infra"
+"Publish the privacy note","Task","","E10 SEO & Analytics","Be explicit about what is tracked.
+
+Acceptance criteria:
+- One paragraph; no third-party cookies unless justified","2","Medium","panel:seo","Content"
+"Complete the pre-launch checklist","Task","","E11 Launch","Ship with no known embarrassment.
+
+Acceptance criteria:
+- All charter section 7 boxes checked in production","3","High","area:quality","QA"
+"Run the cross-browser matrix","Task","","E11 Launch","Work everywhere the audience is.
+
+Acceptance criteria:
+- Tested on iOS Safari, Android Chrome, Firefox, desktop Safari","3","High","area:quality","QA"
+"Write announcement copy","Task","","E11 Launch","Avoid a silent launch.
+
+Acceptance criteria:
+- One LinkedIn post, one short post elsewhere, one email to five amplifiers","2","Medium","area:content","Content"
+"Configure monitoring","Task","","E11 Launch","Learn about failures first.
+
+Acceptance criteria:
+- Uptime check; error tracking; weekly dashboard review scheduled","2","High","area:build","Infra"
+"Run the launch retrospective","Task","","E11 Launch","Improve the next launch.
+
+Acceptance criteria:
+- Written retro; three improvements logged as stories","1","High","area:quality","QA"
+"Review the first 30 days of analytics","Task","","E12 Iteration","Learn what visitors actually do.
+
+Acceptance criteria:
+- Funnel report; three hypotheses; decisions recorded","2","Medium","area:quality","QA"
+"Run five user tests","Task","","E12 Iteration","See the confusion you cannot see yourself.
+
+Acceptance criteria:
+- Five sessions; notes recorded; top three friction points ranked","5","Low","area:quality","QA"
+"Build the experiment backlog","Task","","E12 Iteration","Make improvement continuous.
+
+Acceptance criteria:
+- Ranked experiments with hypothesis and success metric","2","Low","area:quality","QA"
+"Add an above-fold resume CTA","Task","","E13 Recruiter Experience","Let a recruiter act immediately.
+
+Acceptance criteria:
+- Visible at 390x844; 44px minimum tap target","2","High","panel:recruiter","Frontend"
+"Add persistent mobile contact access","Task","","E13 Recruiter Experience","Remove the hunt for contact details.
+
+Acceptance criteria:
+- Sticky action or footer CTA within one thumb movement","2","Medium","panel:recruiter","Frontend"
+"Build the recruiter skim view","Task","","E13 Recruiter Experience","Expose the facts a screener needs.
+
+Acceptance criteria:
+- Role, seniority, stack, location, availability in one viewport","3","High","panel:recruiter","Content"
+"Build a two-field contact form","Task","","E13 Recruiter Experience","Make sending a message take 30 seconds.
+
+Acceptance criteria:
+- Name, email, message; visible email alternative; success state","3","Medium","panel:recruiter","Frontend"
+"Meet the mobile load budget","Task","","E13 Recruiter Experience","Survive mobile data.
+
+Acceptance criteria:
+- LCP under 2.0s on throttled 4G; under 500kB above the fold","2","High","panel:recruiter","Frontend"
