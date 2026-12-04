@@ -1,5 +1,7 @@
 # Portfolio OS
 
+[![CI](https://github.com/manueldiazcoder/portafolio/actions/workflows/ci.yml/badge.svg)](https://github.com/manueldiazcoder/portafolio/actions/workflows/ci.yml)
+
 Un plan documentado para construir un portafolio que destaque por **diseño, experiencia y funcionalidades**.
 
 **Método:** Scrum, adaptado a una sola persona, ejecutado en **Jira**.
@@ -17,7 +19,7 @@ Un plan documentado para construir un portafolio que destaque por **diseño, exp
 | Duración del sprint | 1 semana (lun → vie) |
 | Ventana del Sprint 1 | Lun 2026-11-16 → **Vie 2026-12-11 18:00** (fecha extendida el 2026-12-04) |
 | Capacidad | 20 puntos por sprint (40 h/semana) |
-| Progreso del Sprint 1 | **1 de 7 historias hechas** · 1 en curso · 18 puntos restantes |
+| Progreso del Sprint 1 | **2 de 7 historias hechas** · 0 en curso · 15 puntos restantes |
 | Clave del proyecto en Jira | `POR` — 91 issues (14 épicas + 77 ítems, 221 pts), tablero verificado 2026-11-15 |
 | Idioma del contenido | Español (decisión ADR-009, 2026-12-04) |
 
@@ -48,7 +50,7 @@ Un plan documentado para construir un portafolio que destaque por **diseño, exp
 
 ### Siguiente acción
 
-Terminar **POR-43** (repositorio con lint y CI): subir el repo a `github.com/manueldiazcoder/portafolio` y confirmar que el pipeline pasa en GitHub Actions. Después sigue POR-44 (deploys de preview y producción). Historial de defectos en `sprints/jira-board-verification.md`.
+**POR-44** — deploys de preview y producción (3 pts). El roadmap lo tenía para el martes 8, pero POR-43 cerró el viernes 4, así que se puede adelantar al lunes 7 y ganar margen para **POR-23** (5 pts), la historia más riesgosa del sprint, el miércoles. Historial de defectos en `sprints/jira-board-verification.md`.
 
 > **Nota:** el titular de la portada es la historia **P-020**, programada para el Sprint 2. Está apartado a propósito. Es más fácil escribirlo cuando ya existen los casos de estudio y hay evidencia que señalar.
 
