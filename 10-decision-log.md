@@ -258,3 +258,32 @@ Next.js App Router with React Server Components, MDX content, Zod validation in 
 
 **Revisit if**
 The performance budget cannot be met on a real device, in which case the fallback is static export plus a lighter router.
+
+---
+
+## ADR-009 — Language: Spanish for everything the world reads
+
+**Date:** 2026-12-04
+**Status:** Accepted — decision made by the owner
+
+**Context**
+The owner applies to job offers in Colombia. On 2026-12-04 he stated: *"Remember we work in English, but all we write in the repo and the portfolio web should be in Spanish, because I'm applying to job offers in Colombia."* Until today every document in this repository was written in English.
+
+**Options considered**
+
+1. **English everywhere** — matches the remote-first LATAM/US target recorded in `15-requirements.md`, but reads foreign to a recruiter in Cali and to the market he just named.
+2. **Spanish for public content, English for engineering content** — chosen.
+3. **Full bilingual from day one** (`next-intl`, `/es` + `/en`) — doubles content work before a single case study exists.
+
+**Decision**
+The portfolio website and the repository's public-facing text are written in **Spanish**. Applied on 2026-12-04: `<html lang="es">`, page copy, metadata title, README, code comments. Code identifiers, script names and CI configuration stay in English, because that is the industry convention and the tooling itself is English.
+
+**Consequences**
+
+- Easier: a recruiter in Colombia reads the site without friction, and the copy matches the market he named.
+- Harder: the remote-first US target in `15-requirements.md` is now underserved — a Spanish-only site does not survive an English-speaking screen.
+- Reversible at moderate cost: the Next.js App Router makes adding an `/en` route later a translation pass over `app/`, not a rebuild.
+- Scope still open: whether the 18 internal planning documents also change language, pending the owner's answer.
+
+**Revisit if**
+He applies outside Colombia, or approval #2 (the audience) is signed with a target that includes English-speaking employers.
