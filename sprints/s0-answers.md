@@ -10,7 +10,7 @@
 | # | Question | Answer |
 |---|---|---|
 | 1 | Role and seniority | **Full Stack Developer** (Java/Spring Boot + Angular/React). Junior-to-mid: 1+ year freelancing, project work since 2020, technologist degree, no formal dev employment yet |
-| 2 | Market | **Remote-first product companies in LATAM and the US**, plus local offers in **Cali, Colombia**. Open to hybrid and onsite |
+| 2 | Market | ~~Remote-first product companies in LATAM and the US, plus local offers in Cali, Colombia~~ → **SUPERSEDED 2026-12-06.** Now: intern/hybrid/remote in Cali + Colombia, freelance in Spanish, English as a differentiator. Source of truth: Decision 2 in `16-approvals.md`. |
 | 3 | Capacity | **40 hours per week** — 8 hours a day, Monday to Friday, weekends off |
 | 4 | Projects | 4 publishable or near-publishable. See `13-fact-base.md` §Projects |
 | 5 | Positioning sentence | Resolved. See below |

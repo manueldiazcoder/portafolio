@@ -2,15 +2,15 @@
 
 **Status:** Draft v0.1 (Sprint 0)
 **Owner:** `[YOUR NAME]`
-**Last updated:** 2026-11-15
+**Last updated:** 2026-12-06
 
 ---
 
 ## 1. Positioning statement
 
-> For **hiring managers at remote-first product companies in LATAM and the US** who are screening **full-stack developers** in under a minute, this portfolio is **a proof-of-work site** that shows **how I take a product from messy requirements to a deployed, documented system** — unlike a gallery portfolio, which shows finished screens and leaves the judgment to guesswork.
+> For **hiring managers and recruiters at companies in Cali and across Colombia** who are screening **full-stack developers** in under a minute, this portfolio is **a proof-of-work site** that shows **how I take a product from messy requirements to a deployed, documented system** — unlike a gallery portfolio, which shows finished screens and leaves the judgment to guesswork.
 
-Resolved in Sprint 0: full-stack roles (Java/Spring Boot + Angular/React), based in Cali, Colombia, open to remote-first companies and local opportunities.
+Resolved in Sprint 0: full-stack roles (Java/Spring Boot + Angular/React), based in Cali, Colombia. Audience reconfirmed 2026-12-06 (Decision 2): **intern, hybrid or remote positions primarily in Cali and across Colombia**, plus **freelance work in Spanish**; **English is a differentiator**, not the target market.
 
 **The sentence everything descends from:**
 
@@ -99,7 +99,7 @@ Fill this in during Sprint 0, day 2. Eight sites maximum. The goal is not inspir
 | 7 | `[URL]` | Direct competitor | | | | |
 | 8 | `[URL]` | Direct competitor | | | | |
 
-**Aspirational** means craft references, not competitors: people whose sites you admire regardless of market. **Direct competitor** means a full-stack developer in Colombia or LATAM applying to the same remote roles you are.
+**Aspirational** means craft references, not competitors: people whose sites you admire regardless of market. **Direct competitor** means a full-stack developer in Colombia applying to the same intern, hybrid and remote roles you are.
 
 Where to find the direct competitors (30 minutes, no more):
 

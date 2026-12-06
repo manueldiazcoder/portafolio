@@ -1,6 +1,6 @@
 # 16 — Approvals
 
-**Status:** waiting for you. Nothing is built until this page is signed.
+**Status:** 3 of 5 signed — #2 Audience (2026-12-06), #3 Technology, #5 Rhythm. Still waiting on **#1 The message** and **#4 The quality bar**. `15-requirements.md` stays DRAFT until all five are in.
 **Rule:** you decide five things. Everything else I decide, and you can veto at any time.
 
 ---
@@ -41,7 +41,7 @@ You do not need to be a technology expert to approve these. Each one is written 
 
 **Your call:** `[ ] approve` `[ ] change` `[ ] reject` → **`change`**, answered 2026-12-06.
 
-### Answer received — 2026-12-06 (awaiting your confirmation of the wording)
+### Answer received — 2026-12-06 ✅ confirmed by the owner the same day
 
 > *"I want to apply to offers intern, hybrid or remote principaly in Cali or general Colombia, also I want to apply freelance job offers in spanish, and finally the english in this is a plus for me to stand out as a candidate for this offers type."*
 
@@ -60,9 +60,9 @@ You do not need to be a technology expert to approve these. Each one is written 
 - This file, line 40 — freelance was defined as *"different site, different copy."* It now shares this site as a secondary section.
 - `00-project-charter.md` already lists *"peers and potential clients"* as the secondary audience — **your answer matches the charter, not the old proposal.** No charter change needed.
 
-**Your call:** `[ ] approve the wording` `[ ] correct me`
+**Your call:** ✅ **approved** — the owner confirmed all three points on 2026-12-06: *"Yes, that 3 points are the meant … that are the 3 key objectives for my portfolio."*
 
-**The sign-off table below stays empty until you do.**
+**Applied to:** `01-product-vision.md` §1 (positioning + competitor definition), `sprints/s0-answers.md` (marked superseded).
 
 ---
 
@@ -151,7 +151,7 @@ Or answer in Spanish and I will translate the decision into the documents. The d
 | # | Decision | Answer | Date |
 |---|---|---|---|
 | 1 | Message | | |
-| 2 | Audience | | |
+| 2 | Audience | ✅ Intern/hybrid/remote in Cali + Colombia · freelance in Spanish · English as a differentiator | 2026-12-06 |
 | 3 | Technology | ✅ Next.js, SSR available per route | 2026-11-15 |
 | 4 | Quality bar | | |
 | 5 | Rhythm | ✅ One-week sprints | 2026-11-15 |
