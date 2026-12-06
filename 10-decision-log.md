@@ -287,3 +287,31 @@ The portfolio website and the repository's public-facing text are written in **S
 
 **Revisit if**
 He applies outside Colombia, or approval #2 (the audience) is signed with a target that includes English-speaking employers.
+
+---
+
+## ADR-010 — Language reversed: English everywhere, Spanish README added (supersedes ADR-009)
+
+**Date:** 2026-12-06
+**Status:** Accepted — decision made by the owner
+
+**Context**
+ADR-009 (2026-12-04) put the site copy, the README and the code comments in Spanish, because the owner said he was applying to job offers in Colombia. Two days later he reversed it: *"I work entirely in English and I regret my decision. I want everything in this project in English, but also I want a Spanish version of the README file."* He also confirmed option A on the open scope question: the 18 internal planning documents stay in English.
+
+**Options considered**
+
+1. Keep ADR-009 — consistent with a Colombia-only reading of the audience, but the owner works in English and the remote-first target in `15-requirements.md` needs English.
+2. **English everywhere + one Spanish README** — chosen.
+3. Full bilingual (`/es` + `/en` routes) — content cost before a single case study exists.
+
+**Decision**
+Everything in this project is written in **English**: site copy, `<html lang>`, the primary README, code comments, identifiers, script names and CI configuration. The single exception is **`README.es.md`**, a Spanish translation of the README linked from the top of `README.md` (and linking back), so a recruiter who lands on the repository from Colombia can read it without friction.
+
+**Consequences**
+
+- The remote-first LATAM/US target in `15-requirements.md` is served again, and the site copy matches the language the owner actually works in.
+- One recurring cost: `README.es.md` must be updated whenever `README.md` changes, or it goes stale. The language link at the top of each file is the reminder.
+- ADR-009 is void. It is kept in this log for the record — it cost two days and one extra file.
+
+**Revisit if**
+`README.es.md` falls more than one update behind `README.md`, or the owner decides Colombia is the only market again.

@@ -2,107 +2,109 @@
 
 [![CI](https://github.com/manueldiazcoder/portafolio/actions/workflows/ci.yml/badge.svg)](https://github.com/manueldiazcoder/portafolio/actions/workflows/ci.yml)
 
-Un plan documentado para construir un portafolio que destaque por **diseño, experiencia y funcionalidades**.
+> **Español:** [README.es.md](README.es.md)
 
-**Método:** Scrum, adaptado a una sola persona, ejecutado en **Jira**.
-**Revisores:** un panel fijo de expertos (reclutador, hiring manager, diseñador de producto, diseñador de ingeniería, psicólogo, especialista en accesibilidad, SEO/analytics, redactor).
+A documentation-first plan for building a portfolio that stands out for **design, experience, and features**.
 
-**La regla de este repo:** los documentos son la fuente de verdad, Jira es la capa de ejecución, y cada sprint termina con evidencia que se puede señalar.
+**Method:** Scrum, adapted for a solo builder, executed in **Jira**.
+**Reviewers:** a standing expert panel (recruiter, hiring manager, product designer, design engineer, psychologist, accessibility specialist, SEO/analytics, copywriter).
+
+**The rule of this repo:** the docs are the source of truth, Jira is the execution layer, and every sprint ends with evidence you can point at.
 
 ---
 
-## Estado — 2026-12-04
+## Status — 2026-12-04
 
-| Campo | Valor |
+| Field | Value |
 |---|---|
-| Fase | **Sprint 1 — Fundación (activo)** |
-| Duración del sprint | 1 semana (lun → vie) |
-| Ventana del Sprint 1 | Lun 2026-11-16 → **Vie 2026-12-11 18:00** (fecha extendida el 2026-12-04) |
-| Capacidad | 20 puntos por sprint (40 h/semana) |
-| Progreso del Sprint 1 | **2 de 7 historias hechas** · 0 en curso · 15 puntos restantes |
-| Clave del proyecto en Jira | `POR` — 91 issues (14 épicas + 77 ítems, 221 pts), tablero verificado 2026-11-15 |
-| Idioma del contenido | Español (decisión ADR-009, 2026-12-04) |
+| Phase | **Sprint 1 — Foundation (active)** |
+| Sprint length | 1 week (Mon → Fri) |
+| Sprint 1 window | Mon 2026-11-16 → **Fri 2026-12-11 18:00** (end date extended 2026-12-04) |
+| Capacity | 20 points per sprint (40 h/week) |
+| Sprint 1 progress | **2 of 7 stories done** · 0 in progress · 15 points remaining |
+| Jira project key | `POR` — 91 issues (14 epics + 77 items, 221 pts), board verified 2026-11-15 |
+| Content language | **English** — ADR-010 (2026-12-06), supersedes ADR-009 |
 
-### Dónde estamos
+### Where we are
 
-| Sprint | Enfoque | Estado |
+| Sprint | Focus | Status |
 |---|---|---|
-| **S0** | Descubrimiento: posicionamiento, audiencia, requisitos, stack | 🟡 en curso |
-| S1 | Fundación: tipografía, color, tokens, repo, deploy | ⬜ siguiente |
-| S2 | Primera sección: hero, índice de trabajos, un caso real | ⬜ |
-| S3 | Profundidad de casos: decisiones, métricas, reflexión | ⬜ |
-| S4 | Interacción firma | ⬜ |
-| S5 | Ruta del reclutador y pulido de contenido | ⬜ |
-| S6 | Pasada de calidad: accesibilidad y rendimiento | ⬜ |
-| S7 | Preparación de lanzamiento: SEO, analytics, cross-browser | ⬜ |
-| S8 | Lanzamiento | ⬜ |
-| S9 | Buffer, luego v1.1 | ⬜ |
+| **S0** | Discovery: positioning, audience, requirements, stack | 🟡 in progress |
+| S1 | Foundation: type, color, tokens, repo, deploy | ⬜ next |
+| S2 | First slice: hero, work index, one real case study | ⬜ |
+| S3 | Case study depth: decisions, metrics, reflection | ⬜ |
+| S4 | Signature interaction | ⬜ |
+| S5 | Recruiter path and content polish | ⬜ |
+| S6 | Quality pass: accessibility and performance | ⬜ |
+| S7 | Launch prep: SEO, analytics, cross-browser | ⬜ |
+| S8 | Launch | ⬜ |
+| S9 | Buffer, then v1.1 | ⬜ |
 
-### Aprobaciones
+### Approvals
 
-| # | Decisión | Estado |
+| # | Decision | Status |
 |---|---|---|
-| 1 | El mensaje | ⬜ pendiente (titular apartado, ver abajo) |
-| 2 | La audiencia | ⬜ pendiente |
-| 3 | Tecnología | ✅ Next.js, SSR disponible por ruta |
-| 4 | Estándar de calidad | ⬜ pendiente |
-| 5 | Ritmo | ✅ Sprints de una semana |
+| 1 | The message | ⬜ pending (headline parked, see below) |
+| 2 | The audience | ⬜ pending |
+| 3 | Technology | ✅ Next.js, SSR available per route |
+| 4 | Quality bar | ⬜ pending |
+| 5 | Rhythm | ✅ One-week sprints |
 
-### Siguiente acción
+### Next action
 
-**POR-44** — deploys de preview y producción (3 pts). El roadmap lo tenía para el martes 8, pero POR-43 cerró el viernes 4, así que se puede adelantar al lunes 7 y ganar margen para **POR-23** (5 pts), la historia más riesgosa del sprint, el miércoles. Historial de defectos en `sprints/jira-board-verification.md`.
+**POR-44** — preview and production deploys (3 pts). The roadmap had it on Tuesday the 8th, but POR-43 closed on Friday the 4th, so it can move to Monday the 7th and build buffer for **POR-23** (5 pts), the riskiest story in the sprint, on Wednesday. Defect history in `sprints/jira-board-verification.md`.
 
-> **Nota:** el titular de la portada es la historia **P-020**, programada para el Sprint 2. Está apartado a propósito. Es más fácil escribirlo cuando ya existen los casos de estudio y hay evidencia que señalar.
+> **Note:** the homepage headline is story **P-020**, scheduled for Sprint 2. It is parked on purpose. It is easier to write once the case studies exist and there is proof to point at.
 
 ---
 
-## Lee en este orden
+## Read in this order
 
-| # | Documento | Qué responde | Frecuencia de actualización |
+| # | Document | What it answers | Update cadence |
 |---|---|---|---|
-| 1 | [`00-project-charter.md`](00-project-charter.md) | Por qué existe, qué significa "terminado", qué queda fuera | Una vez, luego en cada cambio de fase |
-| 2 | [`01-product-vision.md`](01-product-vision.md) | Para quién es, qué lo hace distinto, qué nunca será | Una vez, revisado en Sprint 0 |
-| 3 | [`02-expert-panel.md`](02-expert-panel.md) | Qué juzga cada experto en los primeros 30 segundos, y sus alertas | Referencia durante las revisiones |
-| 4 | [`15-requirements.md`](15-requirements.md) | Qué exigen los cinco expertos, dónde chocan y cómo se resuelve | Firmado una vez, enmendado en refinement |
-| 5 | [`03-scrum-playbook.md`](03-scrum-playbook.md) | Cómo funciona Scrum de verdad en un proyecto de una persona | Referencia cada sprint |
-| 6 | [`04-jira-setup.md`](04-jira-setup.md) | Configuración exacta de Jira, JQL, automatización, importación CSV | Una vez, luego cuando el flujo duela |
-| 7 | [`05-backlog.md`](05-backlog.md) | Épicas, historias de usuario, criterios de aceptación, estimaciones | Cada sesión de refinement |
-| 8 | [`06-roadmap.md`](06-roadmap.md) | Plan sprint por sprint y estrategia de release | Cada planificación de sprint |
-| 9 | [`07-definition-of-done.md`](07-definition-of-done.md) | Las puertas de calidad sin las que nada se envía | Referencia durante las revisiones |
-| 10 | [`08-metrics-and-experiments.md`](08-metrics-and-experiments.md) | Cómo sabrás que funciona y qué probarás | Mensual después del lanzamiento |
-| 11 | [`09-risk-register.md`](09-risk-register.md) | Qué puede descarrilar esto y el disparador de cada mitigación | Cada revisión |
-| 12 | [`10-decision-log.md`](10-decision-log.md) | Por qué se tomaron las decisiones, una página cada una | Cuando se toma una decisión |
-| 13 | [`11-content-templates.md`](11-content-templates.md) | Formatos de caso de estudio, Acerca de y alineación con el CV | Al escribir contenido |
-| 14 | [`12-design-brief.md`](12-design-brief.md) | Principios visuales, reglas de movimiento y el "presupuesto de wow" | Sprint 0, luego congelado para v1 |
-| 15 | [`14-engineering-plan.md`](14-engineering-plan.md) | Stack, estructura del repo, modelo de contenido, presupuestos, pruebas | Sprint 1 |
-| 16 | [`sprints/sprint-0.md`](sprints/sprint-0.md) | Plan día por día del sprint en el que estás ahora | Diario |
-| 17 | [`13-fact-base.md`](13-fact-base.md) | Cada dato que afirma el sitio y la fuente de cada uno | Cuando cambia un dato |
-| 18 | [`jira-import/backlog.csv`](jira-import/backlog.csv) | Backlog importable para Jira | Regenerado desde `05-backlog.md` |
+| 1 | [`00-project-charter.md`](00-project-charter.md) | Why this exists, what "done" means, what is out of scope | Once, then at each phase change |
+| 2 | [`01-product-vision.md`](01-product-vision.md) | Who it is for, what makes it different, what it will never be | Once, revisited in Sprint 0 |
+| 3 | [`02-expert-panel.md`](02-expert-panel.md) | What each expert judges in the first 30 seconds, and their red flags | Reference during reviews |
+| 4 | [`15-requirements.md`](15-requirements.md) | What the five experts require, where they conflict, and how it is resolved | Signed once, amended at refinement |
+| 5 | [`03-scrum-playbook.md`](03-scrum-playbook.md) | How Scrum actually runs on a one-person project | Reference every sprint |
+| 6 | [`04-jira-setup.md`](04-jira-setup.md) | Exact Jira configuration, JQL, automation, CSV import | Once, then when the workflow hurts |
+| 7 | [`05-backlog.md`](05-backlog.md) | Epics, user stories, acceptance criteria, estimates | Every refinement session |
+| 8 | [`06-roadmap.md`](06-roadmap.md) | Sprint-by-sprint plan and release strategy | Every sprint planning |
+| 9 | [`07-definition-of-done.md`](07-definition-of-done.md) | The quality gates nothing ships without | Reference during reviews |
+| 10 | [`08-metrics-and-experiments.md`](08-metrics-and-experiments.md) | How you will know it works, and what you will test | Monthly after launch |
+| 11 | [`09-risk-register.md`](09-risk-register.md) | What can derail this, and the trigger for each mitigation | Every review |
+| 12 | [`10-decision-log.md`](10-decision-log.md) | Why choices were made, in one page each | When a decision is made |
+| 13 | [`11-content-templates.md`](11-content-templates.md) | Case study, About, and resume-alignment formats | When writing content |
+| 14 | [`12-design-brief.md`](12-design-brief.md) | Visual principles, motion rules, and the "wow budget" | Sprint 0, then frozen for v1 |
+| 15 | [`14-engineering-plan.md`](14-engineering-plan.md) | Stack, repo structure, content model, budgets, test strategy | Sprint 1 |
+| 16 | [`sprints/sprint-0.md`](sprints/sprint-0.md) | Day-by-day plan for the sprint you are in right now | Daily |
+| 17 | [`13-fact-base.md`](13-fact-base.md) | Every fact the site claims, and the source for each | When a fact changes |
+| 18 | [`jira-import/backlog.csv`](jira-import/backlog.csv) | Importable backlog for Jira | Regenerated from `05-backlog.md` |
 
 ---
 
-## Cómo usarlo en la práctica
+## How to use this in practice
 
-1. **Lunes, 9:00 — Planificación del sprint (60–90 min).** Elige las historias que quepan en la meta. Muévelas de Backlog a Seleccionado en Jira. Escribe la meta del sprint en una sola frase.
-2. **Diario, 5–10 min.** Responde tres preguntas en comentarios de Jira o en una nota: qué se movió, qué está bloqueado, qué sigue.
-3. **Miércoles — Refinement (45 min).** Prepara el siguiente sprint. Nada entra a un sprint sin cumplir la Definition of Ready.
-4. **Viernes — Review + Retro (60 min).** Muestra el incremento a ti mismo, corre la lista de verificación del panel de experto, registra decisiones, luego inspecciona el proceso y elige una mejora.
-5. **Cualquier día — Decisión.** Si cuesta más de un día de trabajo o es difícil de revertir, escribe una entrada en `10-decision-log.md` antes de construirlo.
+1. **Monday, 9:00 — Sprint planning (60–90 min).** Pick the stories that fit the sprint goal. Move them from Backlog to Selected in Jira. Write the sprint goal in one sentence.
+2. **Daily, 5–10 min.** Answer three questions in Jira comments or a note: what moved, what is blocked, what is next.
+3. **Wednesday — Refinement (45 min).** Groom the next sprint. Nothing enters a sprint without meeting the Definition of Ready.
+4. **Friday — Review + Retro (60 min).** Demo the increment to yourself, run the expert panel checklist, log decisions, then inspect the process and pick one improvement.
+5. **Any day — Decision.** If it costs more than a day of work or is hard to reverse, write an entry in `10-decision-log.md` before building it.
 
 ---
 
-## Leyenda de marcadores
+## Placeholder legend
 
-| Marcador | Significado |
+| Marker | Meaning |
 |---|---|
-| `[TBD]` | Vacío deliberado. Se llena en el Sprint 0. |
-| `[YOUR NAME]` | Dato personal aún sin capturar. |
-| `⚠️ ASSUMPTION` | Algo tratado como cierto hasta validarlo. Se revisa en refinement. |
+| `[TBD]` | Deliberate gap. Fill during Sprint 0. |
+| `[YOUR NAME]` | Personal fact not yet captured. |
+| `⚠️ ASSUMPTION` | Something treated as true until validated. Revisit in refinement. |
 
-Busca `[TBD]` antes de cada planificación de sprint; uno sin resolver en una historia significa que la historia no está Ready.
+Search for `[TBD]` before every sprint planning; an unresolved one in a story means the story is not Ready.
 
 ---
 
-## Definición de "especial" (un párrafo)
+## Definition of "special" (one paragraph)
 
-Un portafolio es especial cuando un desconocido puede (1) decir quién eres en menos de 10 segundos, (2) ver tres piezas de trabajo con decisiones reales y resultados medibles, y (3) sentir que el oficio del sitio en sí es prueba de la habilidad que se afirma. **Diseño**, **experiencia** y **funcionalidades** no son tres pistas separadas — son tres formas de probar la misma afirmación. Por eso este plan tiene un presupuesto de una interacción firma, tres casos de estudio profundos, y un piso duro de accesibilidad y rendimiento.
+A portfolio is special when a stranger can (1) tell who you are in under 10 seconds, (2) see three pieces of work with real decisions and measurable outcomes, and (3) feel that the craft of the site itself is evidence of the skill being claimed. **Design**, **experience**, and **features** are not three separate tracks — they are three ways of proving the same claim. That is why this plan has one signature interaction budget, three deep case studies, and a hard accessibility and performance floor.

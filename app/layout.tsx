@@ -2,14 +2,14 @@ import type { Metadata } from "next";
 import "./globals.css";
 
 export const metadata: Metadata = {
-  title: "Juan Manuel Díaz Burbano — Desarrollador Full Stack",
-  // La descripción se omite a propósito: depende de la aprobación #1 (el mensaje).
-  // Ver 16-approvals.md. Se añade en cuanto esa decisión se firme.
+  title: "Juan Manuel Díaz Burbano — Full Stack Developer",
+  // Description intentionally omitted: it depends on approval #1 (the message).
+  // See 16-approvals.md. Add it the moment that decision is signed.
 };
 
 export default function RootLayout({ children }: LayoutProps<"/">) {
   return (
-    <html lang="es">
+    <html lang="en">
       <body>{children}</body>
     </html>
   );
