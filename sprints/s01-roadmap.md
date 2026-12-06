@@ -1,6 +1,11 @@
 # S01 — Foundation · Roadmap (rebuilt 2026-12-04)
 
-**Sprint goal:** A deployed page exists with the final typography, color, and layout system.
+**Sprint goal:** A page exists with the final typography, color, and layout system.
+
+> **Amended 2026-12-06 by the Product Owner.** The goal originally read *"A **deployed** page exists…"* POR-44 (preview and production deploys, 3 pts) was postponed to Sprint 2 — there is nothing worth showing live yet, and a production deploy would spend 3 points on an empty shell. The word *deployed* left with it.
+>
+> **What this costs:** the deploy pipeline is now unproven. It is Sprint 2's first story, so the next sprint opens with the launch.
+> **What stays:** typography (POR-24), color (POR-25) and layout (POR-37) are untouched, and POR-23 still sets the direction they follow.
 
 **Window:** Mon 2026-11-16 → **Fri 2026-12-11, 18:00 (GMT-5)**. The original end date (Nov 20) passed with 0 of 7 stories done; the end date was extended on 2026-12-04.
 

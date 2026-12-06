@@ -112,7 +112,7 @@ S01 — Foundation
 
 Sprint goal, in the description:
 
-> A deployed page exists with the final typography, color, and layout system.
+> A page exists with the final typography, color, and layout system.
 
 Add these 7 stories by searching their summary:
 

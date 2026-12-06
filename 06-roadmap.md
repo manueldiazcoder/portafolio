@@ -44,7 +44,7 @@ The point of v0.5 is to break the habit of building in private. Feedback on a re
 
 ### S1 — Foundation
 
-**Sprint goal:** A deployed page exists with the final typography, color, and layout system.
+**Sprint goal:** A page exists with the final typography, color, and layout system.
 
 | Deliverable | Stories |
 |---|---|

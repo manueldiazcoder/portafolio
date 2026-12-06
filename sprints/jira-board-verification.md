@@ -111,7 +111,7 @@ POR  ·  91 issues  ·  221 points
 |---|---|
 | Sprint id | 3 |
 | Name | `S01 — Foundation` |
-| Goal | A deployed page exists with the final typography, color, and layout system. |
+| Goal | A page exists with the final typography, color, and layout system. |
 | Start | Mon 2026-11-16 09:00 (GMT-5) |
 | End | ~~Fri 2026-11-20 18:00~~ → **Fri 2026-12-11 18:00 (GMT-5)**, extended 2026-12-04 |
 | State | **active** since 2026-11-16; original end passed with 0 of 7 done |
