@@ -90,7 +90,7 @@ That last line is not bureaucracy. It is the raw material for your case studies.
 - [ ] Every story in the epic meets the story DoD.
 - [ ] The epic outcome is demonstrable in one sentence, on a real device.
 - [ ] The relevant panelist from `02-expert-panel.md` has reviewed it and has no blocking issues.
-- [ ] Documentation updated: `README.md`, decision log, and any affected doc.
+- [ ] Documentation updated: `../README.md`, decision log, and any affected doc.
 - [ ] Nothing in the epic contradicts the product vision.
 
 ---

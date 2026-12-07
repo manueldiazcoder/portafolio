@@ -17,7 +17,7 @@
 
 Two rules decide the sequence:
 
-1. **Deploy on day two** (`14-engineering-plan.md` §14) — the pipeline and a real URL exist before any design work, so nothing gets blocked later.
+1. **Deploy on day two** (`../14-engineering-plan.md` §14) — the pipeline and a real URL exist before any design work, so nothing gets blocked later.
 2. **Design is a chain** — attributes → directions → type → color → spacing. Each step consumes the output of the previous one.
 
 So the mechanical work (no dependencies) goes first, then the chain.

@@ -27,15 +27,15 @@
 
 **Morning (2 h)**
 
-- [ ] Read `00-project-charter.md` and `01-product-vision.md` end to end.
+- [ ] Read `../00-project-charter.md` and `../01-product-vision.md` end to end.
 - [ ] Fill every `[TBD]` in charter §1–5 and vision §1–2.
-- [ ] Write the one-sentence test from `01-product-vision.md` §9. Read it aloud. Rewrite it twice.
+- [ ] Write the one-sentence test from `../01-product-vision.md` §9. Read it aloud. Rewrite it twice.
 - [ ] Choose the target: local market, US remote, or global. Write the reason in one line.
 
 **Afternoon (1.5 h)**
 
-- [ ] P-006: Create the Jira project. Use the exact configuration in `04-jira-setup.md`.
-- [ ] Create the 14 epics from `05-backlog.md`.
+- [ ] P-006: Create the Jira project. Use the exact configuration in `../04-jira-setup.md`.
+- [ ] Create the 14 epics from `../05-backlog.md`.
 - [ ] Import the CSV or paste the top 20 stories manually.
 
 **Definition of done for today:** a stranger could read the positioning statement and correctly guess the role you are applying for.
@@ -65,14 +65,14 @@
 **Morning (1.5 h)**
 
 - [ ] P-005: Confirm the four objectives and their key results. Adjust targets if the baseline is unknown, and mark them as hypotheses.
-- [ ] Define the funnel events. Write them in `08-metrics-and-experiments.md`.
+- [ ] Define the funnel events. Write them in `../08-metrics-and-experiments.md`.
 - [ ] Decide the analytics tool and confirm its free tier covers your traffic.
 
 **Afternoon (2 h)**
 
 - [ ] P-007: Spike on stack and hosting. Three options, one page each: cost, deploy path, performance ceiling, migration cost.
 - [ ] Decide the domain. Buy it, or schedule the purchase for Sprint 1.
-- [ ] Write the decision entry in `10-decision-log.md`.
+- [ ] Write the decision entry in `../10-decision-log.md`.
 
 **Definition of done for today:** the stack decision is written down with a reason, and the domain situation is resolved.
 
@@ -84,13 +84,13 @@
 
 - [ ] Import the full backlog into Jira. Verify epic links and story points.
 - [ ] Order the top 20 by value. Re-estimate anything that feels wrong.
-- [ ] Add the `panel:` label to every story that has an owner from `02-expert-panel.md`.
+- [ ] Add the `panel:` label to every story that has an owner from `../02-expert-panel.md`.
 
 **Afternoon (1.5 h)**
 
 - [ ] Set up the board columns, swimlanes by epic, and card layout.
 - [ ] Create the saved filters and the `Portfolio — Health` dashboard.
-- [ ] Add the six automation rules from `04-jira-setup.md` §9. Test rule 1 once.
+- [ ] Add the six automation rules from `../04-jira-setup.md` §9. Test rule 1 once.
 
 **Definition of done for today:** opening Jira tells you exactly what to do next without opening any other document.
 
@@ -100,9 +100,9 @@
 
 **Morning (2 h)**
 
-- [ ] Fill the remaining `[TBD]` in `12-design-brief.md` §3 (chosen direction comes in S1, but the constraints should be set now).
+- [ ] Fill the remaining `[TBD]` in `../12-design-brief.md` §3 (chosen direction comes in S1, but the constraints should be set now).
 - [ ] Confirm the sprint capacity number. If it is below 12 points, cut scope in S1–S2 now, not later.
-- [ ] Update `README.md` status.
+- [ ] Update `../../README.md` status.
 
 **15:00 — Sprint review (30 min)**
 
@@ -127,7 +127,7 @@ Pick **one** Try for Sprint 1. Write it as a story with a due date.
 ## Sprint 0 exit checklist
 
 - [ ] No `[TBD]` remains in charter §1–5 or vision §1–2.
-- [ ] `15-requirements.md` signed off by all five experts.
+- [ ] `../15-requirements.md` signed off by all five experts.
 - [ ] Three case studies chosen, with evidence confirmed.
 - [ ] Four objectives with measurable key results.
 - [ ] Funnel events defined.

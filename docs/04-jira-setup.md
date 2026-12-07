@@ -16,7 +16,7 @@ The rest of this document is reference material. This table is the whole job.
 |---|---|---|
 | 1 | Jira → Projects → Create project → Software development → Scrum → **Team-managed**. Name `Portfolio`, key `POR` | 2 min |
 | 2 | Create the 14 epics. Paste the names from `05-backlog.md` (E0 through E13). Keep the `E#` prefix | 6 min |
-| 3 | Import `jira-import/backlog.csv` with **two rows first**, then the rest | 8 min |
+| 3 | Import `../tools/jira-import/backlog.csv` with **two rows first**, then the rest | 8 min |
 | 4 | Board settings: columns To Do / In Progress / In Review / Done, swimlanes by Epic, card layout showing points | 3 min |
 | 5 | Save the five JQL filters from §8, and create the `Portfolio — Health` dashboard | 3 min |
 | 6 | Create sprint `S01 — Foundation`, drag in P-010, P-011, P-012, P-013, P-040, P-050, P-051 (21 pts), press **Start sprint** | 3 min |
@@ -225,7 +225,7 @@ Rule 1 is the important one. The rest are conveniences.
 
 ## 10. CSV import
 
-`jira-import/backlog.csv` contains the initial backlog: 14 epic rows plus 77 stories (91 rows total).
+`../tools/jira-import/backlog.csv` contains the initial backlog: 14 epic rows plus 77 stories (91 rows total).
 
 Columns:
 
@@ -256,7 +256,7 @@ If epic linking fails, the workaround is fast: import stories without epics, the
 | Integration | Value | Setup |
 |---|---|---|
 | **GitHub** | Commits and PRs appear on the issue; branches auto-link | Jira → Apps → GitHub, connect the repo |
-| **Docs** | Link `README.md` and decision entries from the epic description | Paste the repo URL in the epic |
+| **Docs** | Link `../README.md` and decision entries from the epic description | Paste the repo URL in the epic |
 | **Calendar** | Sprint planning and review as recurring events | Add the Jira sprint dates to your calendar |
 
 Branch naming convention, so Jira links automatically:

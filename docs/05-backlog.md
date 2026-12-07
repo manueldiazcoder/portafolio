@@ -7,7 +7,7 @@
 
 **How to read this:** each row is a story with testable acceptance criteria. `Pt` is the estimate in story points. `Pri` uses MoSCoW: **M**ust / **S**hould / **C**ould. Anything marked **C** is a candidate for the cut list in `06-roadmap.md`.
 
-**Workflow:** this document is the human-readable version. The importable version lives in `jira-import/backlog.csv`. When they disagree, this file wins — then regenerate the CSV.
+**Workflow:** this document is the human-readable version. The importable version lives in `../tools/jira-import/backlog.csv`. When they disagree, this file wins — then regenerate the CSV.
 
 ---
 

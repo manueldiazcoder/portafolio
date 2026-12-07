@@ -10,9 +10,9 @@
 | # | Question | Answer |
 |---|---|---|
 | 1 | Role and seniority | **Full Stack Developer** (Java/Spring Boot + Angular/React). Junior-to-mid: 1+ year freelancing, project work since 2020, technologist degree, no formal dev employment yet |
-| 2 | Market | ~~Remote-first product companies in LATAM and the US, plus local offers in Cali, Colombia~~ → **SUPERSEDED 2026-12-06.** Now: intern/hybrid/remote in Cali + Colombia, freelance in Spanish, English as a differentiator. Source of truth: Decision 2 in `16-approvals.md`. |
+| 2 | Market | ~~Remote-first product companies in LATAM and the US, plus local offers in Cali, Colombia~~ → **SUPERSEDED 2026-12-06.** Now: intern/hybrid/remote in Cali + Colombia, freelance in Spanish, English as a differentiator. Source of truth: Decision 2 in `../16-approvals.md`. |
 | 3 | Capacity | **40 hours per week** — 8 hours a day, Monday to Friday, weekends off |
-| 4 | Projects | 4 publishable or near-publishable. See `13-fact-base.md` §Projects |
+| 4 | Projects | 4 publishable or near-publishable. See `../13-fact-base.md` §Projects |
 | 5 | Positioning sentence | Resolved. See below |
 
 ---
@@ -47,7 +47,7 @@ The earlier note assumed 8 hours per **week**. It is 8 hours per **day**: 40 hou
 
 ## Risk to watch
 
-40 hours a week on the portfolio, while still running property operations, is a full schedule. If a week drops below 20 hours, say so at the Friday review and we adjust the commitment instead of pretending. See R7 in `09-risk-register.md`.
+40 hours a week on the portfolio, while still running property operations, is a full schedule. If a week drops below 20 hours, say so at the Friday review and we adjust the commitment instead of pretending. See R7 in `../09-risk-register.md`.
 
 ---
 

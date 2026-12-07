@@ -2,7 +2,7 @@
 
 Do this in one sitting. Do not stop to customize anything. The board exists to hold work, not to be admired.
 
-**Have open:** this file, `jira-import/backlog.csv`, and Jira in a browser tab.
+**Have open:** this file, `../../tools/jira-import/backlog.csv`, and Jira in a browser tab.
 
 ---
 
@@ -46,7 +46,7 @@ E13 Recruiter Experience
 
 ## Step 3 · Import the stories (8 min)
 
-1. **Test first:** create a CSV with only the header and two rows from `backlog.csv`. Import it. Confirm the epic link and the story points land correctly.
+1. **Test first:** create a CSV with only the header and two rows from `../../tools/jira-import/backlog.csv`. Import it. Confirm the epic link and the story points land correctly.
 2. If the test works: Issues → **Import issues from CSV** → upload the full file.
 3. Encoding `UTF-8`, delimiter `,`.
 4. Map:
@@ -165,4 +165,4 @@ Monday 9:00 → press Start → the clock begins.
 
 ## After the session
 
-You have a board, an ordered backlog, and a scoped sprint. **Stop configuring.** Open `06-roadmap.md`, read the S1 row, and get to work on Monday.
+You have a board, an ordered backlog, and a scoped sprint. **Stop configuring.** Open `../06-roadmap.md`, read the S1 row, and get to work on Monday.

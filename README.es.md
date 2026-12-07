@@ -52,7 +52,7 @@ Un plan documentado para construir un portafolio que destaque por **diseño, exp
 
 ### Siguiente acción
 
-**POR-44** — deploys de preview y producción (3 pts). El roadmap lo tenía para el martes 8, pero POR-43 cerró el viernes 4, así que se puede adelantar al lunes 7 y ganar margen para **POR-23** (5 pts), la historia más riesgosa del sprint, el miércoles. Historial de defectos en `sprints/jira-board-verification.md`.
+**POR-44** — deploys de preview y producción (3 pts). El roadmap lo tenía para el martes 8, pero POR-43 cerró el viernes 4, así que se puede adelantar al lunes 7 y ganar margen para **POR-23** (5 pts), la historia más riesgosa del sprint, el miércoles. Historial de defectos en `docs/sprints/jira-board-verification.md`.
 
 > **Nota:** el titular de la portada es la historia **P-020**, programada para el Sprint 2. Está apartado a propósito. Es más fácil escribirlo cuando ya existen los casos de estudio y hay evidencia que señalar.
 
@@ -62,24 +62,24 @@ Un plan documentado para construir un portafolio que destaque por **diseño, exp
 
 | # | Documento | Qué responde | Frecuencia de actualización |
 |---|---|---|---|
-| 1 | [`00-project-charter.md`](00-project-charter.md) | Por qué existe, qué significa "terminado", qué queda fuera | Una vez, luego en cada cambio de fase |
-| 2 | [`01-product-vision.md`](01-product-vision.md) | Para quién es, qué lo hace distinto, qué nunca será | Una vez, revisado en Sprint 0 |
-| 3 | [`02-expert-panel.md`](02-expert-panel.md) | Qué juzga cada experto en los primeros 30 segundos, y sus alertas | Referencia durante las revisiones |
-| 4 | [`15-requirements.md`](15-requirements.md) | Qué exigen los cinco expertos, dónde chocan y cómo se resuelve | Firmado una vez, enmendado en refinement |
-| 5 | [`03-scrum-playbook.md`](03-scrum-playbook.md) | Cómo funciona Scrum de verdad en un proyecto de una persona | Referencia cada sprint |
-| 6 | [`04-jira-setup.md`](04-jira-setup.md) | Configuración exacta de Jira, JQL, automatización, importación CSV | Una vez, luego cuando el flujo duela |
-| 7 | [`05-backlog.md`](05-backlog.md) | Épicas, historias de usuario, criterios de aceptación, estimaciones | Cada sesión de refinement |
-| 8 | [`06-roadmap.md`](06-roadmap.md) | Plan sprint por sprint y estrategia de release | Cada planificación de sprint |
-| 9 | [`07-definition-of-done.md`](07-definition-of-done.md) | Las puertas de calidad sin las que nada se envía | Referencia durante las revisiones |
-| 10 | [`08-metrics-and-experiments.md`](08-metrics-and-experiments.md) | Cómo sabrás que funciona y qué probarás | Mensual después del lanzamiento |
-| 11 | [`09-risk-register.md`](09-risk-register.md) | Qué puede descarrilar esto y el disparador de cada mitigación | Cada revisión |
-| 12 | [`10-decision-log.md`](10-decision-log.md) | Por qué se tomaron las decisiones, una página cada una | Cuando se toma una decisión |
-| 13 | [`11-content-templates.md`](11-content-templates.md) | Formatos de caso de estudio, Acerca de y alineación con el CV | Al escribir contenido |
-| 14 | [`12-design-brief.md`](12-design-brief.md) | Principios visuales, reglas de movimiento y el "presupuesto de wow" | Sprint 0, luego congelado para v1 |
-| 15 | [`14-engineering-plan.md`](14-engineering-plan.md) | Stack, estructura del repo, modelo de contenido, presupuestos, pruebas | Sprint 1 |
-| 16 | [`sprints/sprint-0.md`](sprints/sprint-0.md) | Plan día por día del sprint en el que estás ahora | Diario |
-| 17 | [`13-fact-base.md`](13-fact-base.md) | Cada dato que afirma el sitio y la fuente de cada uno | Cuando cambia un dato |
-| 18 | [`jira-import/backlog.csv`](jira-import/backlog.csv) | Backlog importable para Jira | Regenerado desde `05-backlog.md` |
+| 1 | [`docs/00-project-charter.md`](docs/00-project-charter.md) | Por qué existe, qué significa "terminado", qué queda fuera | Una vez, luego en cada cambio de fase |
+| 2 | [`docs/01-product-vision.md`](docs/01-product-vision.md) | Para quién es, qué lo hace distinto, qué nunca será | Una vez, revisado en Sprint 0 |
+| 3 | [`docs/02-expert-panel.md`](docs/02-expert-panel.md) | Qué juzga cada experto en los primeros 30 segundos, y sus alertas | Referencia durante las revisiones |
+| 4 | [`docs/15-requirements.md`](docs/15-requirements.md) | Qué exigen los cinco expertos, dónde chocan y cómo se resuelve | Firmado una vez, enmendado en refinement |
+| 5 | [`docs/03-scrum-playbook.md`](docs/03-scrum-playbook.md) | Cómo funciona Scrum de verdad en un proyecto de una persona | Referencia cada sprint |
+| 6 | [`docs/04-jira-setup.md`](docs/04-jira-setup.md) | Configuración exacta de Jira, JQL, automatización, importación CSV | Una vez, luego cuando el flujo duela |
+| 7 | [`docs/05-backlog.md`](docs/05-backlog.md) | Épicas, historias de usuario, criterios de aceptación, estimaciones | Cada sesión de refinement |
+| 8 | [`docs/06-roadmap.md`](docs/06-roadmap.md) | Plan sprint por sprint y estrategia de release | Cada planificación de sprint |
+| 9 | [`docs/07-definition-of-done.md`](docs/07-definition-of-done.md) | Las puertas de calidad sin las que nada se envía | Referencia durante las revisiones |
+| 10 | [`docs/08-metrics-and-experiments.md`](docs/08-metrics-and-experiments.md) | Cómo sabrás que funciona y qué probarás | Mensual después del lanzamiento |
+| 11 | [`docs/09-risk-register.md`](docs/09-risk-register.md) | Qué puede descarrilar esto y el disparador de cada mitigación | Cada revisión |
+| 12 | [`docs/10-decision-log.md`](docs/10-decision-log.md) | Por qué se tomaron las decisiones, una página cada una | Cuando se toma una decisión |
+| 13 | [`docs/11-content-templates.md`](docs/11-content-templates.md) | Formatos de caso de estudio, Acerca de y alineación con el CV | Al escribir contenido |
+| 14 | [`docs/12-design-brief.md`](docs/12-design-brief.md) | Principios visuales, reglas de movimiento y el "presupuesto de wow" | Sprint 0, luego congelado para v1 |
+| 15 | [`docs/14-engineering-plan.md`](docs/14-engineering-plan.md) | Stack, estructura del repo, modelo de contenido, presupuestos, pruebas | Sprint 1 |
+| 16 | [`docs/sprints/sprint-0.md`](docs/sprints/sprint-0.md) | Plan día por día del sprint en el que estás ahora | Diario |
+| 17 | [`docs/13-fact-base.md`](docs/13-fact-base.md) | Cada dato que afirma el sitio y la fuente de cada uno | Cuando cambia un dato |
+| 18 | [`tools/jira-import/backlog.csv`](tools/jira-import/backlog.csv) | Backlog importable para Jira | Regenerado desde `docs/05-backlog.md` |
 
 ---
 
@@ -89,7 +89,7 @@ Un plan documentado para construir un portafolio que destaque por **diseño, exp
 2. **Diario, 5–10 min.** Responde tres preguntas en comentarios de Jira o en una nota: qué se movió, qué está bloqueado, qué sigue.
 3. **Miércoles — Refinement (45 min).** Prepara el siguiente sprint. Nada entra a un sprint sin cumplir la Definition of Ready.
 4. **Viernes — Review + Retro (60 min).** Muestra el incremento a ti mismo, corre la lista de verificación del panel de experto, registra decisiones, luego inspecciona el proceso y elige una mejora.
-5. **Cualquier día — Decisión.** Si cuesta más de un día de trabajo o es difícil de revertir, escribe una entrada en `10-decision-log.md` antes de construirlo.
+5. **Cualquier día — Decisión.** Si cuesta más de un día de trabajo o es difícil de revertir, escribe una entrada en `docs/10-decision-log.md` antes de construirlo.
 
 ---
 
