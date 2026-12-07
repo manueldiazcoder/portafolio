@@ -77,4 +77,6 @@ main ─────────────────────────
 
 The rules above are active now for **story work**. Process documents about the workflow itself (this file) go straight to `main` — describing the rules is not the work.
 
-First real branch: **POR-23 — Produce two visual directions**, scheduled Wednesday 2026-12-09.
+**First branch shipped:** `docs/restructure-folders` — merged as **PR #1** on 2026-12-07. CI ran twice and passed twice: 31 s on the pull request, 28 s on the merge commit.
+
+**Next branch:** **POR-23 — Produce two visual directions**, scheduled Wednesday 2026-12-09.
