@@ -25,7 +25,7 @@ First automated read of the board through the Atlassian MCP, and the two defects
 
 Jira generated the key from the project name. Every document that said `PORT` was corrected in the same session:
 
-`README.md` · `04-jira-setup.md` · `05-backlog.md` · `14-engineering-plan.md` · `sprints/jira-session.md` · `jira-import/verify-board.py`
+`../../README.md` · `../04-jira-setup.md` · `../05-backlog.md` · `../14-engineering-plan.md` · `jira-session.md` · `jira-import/verify-board.py`
 
 Rule going forward: **the key in the docs is `POR`**, branch names are `POR-42-short-slug`, and all JQL uses `project = POR`.
 
@@ -70,7 +70,7 @@ Summary, epic, description, priority, labels, and points survived. No data was l
 | POR-14 | E13 Recruiter Experience | 5 |
 | | **Total** | **77 / 77** |
 
-**Method note:** the mapping was rebuilt from `jira-import/board-import.csv` (summary → epic), matched against the summaries actually on the board, and the run aborted unless all 77 summaries resolved and no duplicates existed. Zero failures.
+**Method note:** the mapping was rebuilt from `../../tools/jira-import/board-import.csv` (summary → epic), matched against the summaries actually on the board, and the run aborted unless all 77 summaries resolved and no duplicates existed. Zero failures.
 
 ---
 

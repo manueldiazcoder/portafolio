@@ -13,11 +13,11 @@ Collected **2026-12-04**. Every URL below was checked and returned HTTP 200 the 
 | ✅ Keep it if | ❌ Reject it if |
 |---|---|
 | The look alone makes you pause | You like the company but not the page |
-| It shows 2 of your 5 attributes — no site shows all 5 | It hits any line in the **"It forbids"** column of `12-design-brief.md` §1 |
+| It shows 2 of your 5 attributes — no site shows all 5 | It hits any line in the **"It forbids"** column of `../12-design-brief.md` §1 |
 | You can screenshot it in a browser today | It's a mockup, an app, or a competitor portfolio (that's POR-17) |
 | It teaches you something you'd apply | It's famous, not good-looking |
 
-**The reject list is already written for you** — `12-design-brief.md` §1, "It forbids": hedging font sizes, corporate "we", template colors, values chosen by eye, unstyled 404s, decorative complexity.
+**The reject list is already written for you** — `../12-design-brief.md` §1, "It forbids": hedging font sizes, corporate "we", template colors, values chosen by eye, unstyled 404s, decorative complexity.
 
 **Rule while sorting:** assign every pick to **one** direction — Editorial, Technical, or Warm minimal. That column count is the evidence POR-23 needs on Wednesday.
 

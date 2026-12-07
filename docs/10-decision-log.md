@@ -305,13 +305,13 @@ ADR-009 (2026-12-04) put the site copy, the README and the code comments in Span
 3. Full bilingual (`/es` + `/en` routes) — content cost before a single case study exists.
 
 **Decision**
-Everything in this project is written in **English**: site copy, `<html lang>`, the primary README, code comments, identifiers, script names and CI configuration. The single exception is **`README.es.md`**, a Spanish translation of the README linked from the top of `README.md` (and linking back), so a recruiter who lands on the repository from Colombia can read it without friction.
+Everything in this project is written in **English**: site copy, `<html lang>`, the primary README, code comments, identifiers, script names and CI configuration. The single exception is **`../README.es.md`**, a Spanish translation of the README linked from the top of `../README.md` (and linking back), so a recruiter who lands on the repository from Colombia can read it without friction.
 
 **Consequences**
 
 - The remote-first LATAM/US target in `15-requirements.md` is served again, and the site copy matches the language the owner actually works in.
-- One recurring cost: `README.es.md` must be updated whenever `README.md` changes, or it goes stale. The language link at the top of each file is the reminder.
+- One recurring cost: `../README.es.md` must be updated whenever `../README.md` changes, or it goes stale. The language link at the top of each file is the reminder.
 - ADR-009 is void. It is kept in this log for the record — it cost two days and one extra file.
 
 **Revisit if**
-`README.es.md` falls more than one update behind `README.md`, or the owner decides Colombia is the only market again.
+`../README.es.md` falls more than one update behind `../README.md`, or the owner decides Colombia is the only market again.

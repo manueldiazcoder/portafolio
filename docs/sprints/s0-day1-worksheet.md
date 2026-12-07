@@ -3,7 +3,7 @@
 **Timebox:** 25 minutes.
 **Rule:** rough answers beat polished non-answers. Typos are fine. You can fix the English later; you cannot fix an empty page.
 
-Fill this in, then send the answers back. I will fold them into `00-project-charter.md` §1–5 and `01-product-vision.md` §1–2, and delete the `[TBD]`s.
+Fill this in, then send the answers back. I will fold them into `../00-project-charter.md` §1–5 and `../01-product-vision.md` §1–2, and delete the `[TBD]`s.
 
 ---
 

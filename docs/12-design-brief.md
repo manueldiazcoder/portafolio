@@ -26,7 +26,7 @@ Five words, ranked. When two of them pull in different directions, the higher on
 
 **Rejected:** `serious` (reads as dull, and it fights `clever`), `honest` (already carried by `human`).
 
-**P-010 progress:** attributes ✅ · anchor reference ✅ (`examplesUI/04-Dec-26_13:36:40_886x482.png`, scope changed 2026-12-04) · one-sentence visual idea ✅
+**P-010 progress:** attributes ✅ · anchor reference ✅ (`references/04-Dec-26_13:36:40_886x482.png`, scope changed 2026-12-04) · one-sentence visual idea ✅
 
 ---
 
@@ -58,7 +58,7 @@ Fill this in during P-011. Each direction is a set of commitments, not a mood.
 
 ### Anchor reference — 2026-12-04
 
-`examplesUI/04-Dec-26_13:36:40_886x482.png` — supplied by the Product Owner as **the** structural reference for the first view, replacing the 20-reference moodboard.
+`references/04-Dec-26_13:36:40_886x482.png` — supplied by the Product Owner as **the** structural reference for the first view, replacing the 20-reference moodboard.
 
 **What it gives:**
 
@@ -266,7 +266,7 @@ A recruiter gives the page ten seconds and asks three questions: **who is this, 
 
 ### The AI chat — scope gap
 
-⚠️ **Not in the backlog.** Verified 2026-12-04: no story in `05-backlog.md` or `jira-import/backlog.csv` mentions a chat, assistant, or AI. It needs a story before it can be built.
+⚠️ **Not in the backlog.** Verified 2026-12-04: no story in `05-backlog.md` or `../tools/jira-import/backlog.csv` mentions a chat, assistant, or AI. It needs a story before it can be built.
 
 **Placement:** fixed bottom-right, 48–56 px trigger, appears after 15 s or 30 % scroll, **never auto-opens**.
 

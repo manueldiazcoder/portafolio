@@ -4,7 +4,7 @@ import "./globals.css";
 export const metadata: Metadata = {
   title: "Juan Manuel Díaz Burbano — Full Stack Developer",
   // Description intentionally omitted: it depends on approval #1 (the message).
-  // See 16-approvals.md. Add it the moment that decision is signed.
+  // See docs/16-approvals.md. Add it the moment that decision is signed.
 };
 
 export default function RootLayout({ children }: LayoutProps<"/">) {
